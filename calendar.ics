@@ -1,0 +1,360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//St Johns Medical College//CAP Fellowship Hub 5.3//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAP Fellowship Batch 2026-27
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:I02@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261207T090000
+DTEND;TZID=Asia/Kolkata:20261207T100000
+SUMMARY:Welcome and the year ahead: handbook\, expectations\, workload\, l
+ eave\, attendance\, RGUHS logbook\, internal assessment\, exit exam and m
+ entor allocation
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: All fellows\nShadow servic
+ es through induction week.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:S01@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261207T140000
+DTEND;TZID=Asia/Kolkata:20261207T150000
+SUMMARY:Ward and paediatric liaison orientation
+DESCRIPTION:Lead: Unit team (lead to be confirmed)\nPresenter: All fellows
+ \nAdmitting a minor under MHCA 2017\; ward routines and activity schedule
+ s\; referral log\, writing and following up a consult.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I10@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:No session: OPD shadowing\, no teaching session
+DESCRIPTION:Presenter: All fellows\nShadow the OPD all day.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I05@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261209T090000
+DTEND;TZID=Asia/Kolkata:20261209T100000
+SUMMARY:The first visit: introduction to child psychiatry and history taki
+ ng\, first-visit assessment algorithm and case record
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: All fellows\nInduction mor
+ ning.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:S03@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261209T140000
+DTEND;TZID=Asia/Kolkata:20261209T150000
+SUMMARY:Acute agitation: de-escalation and safe holding demonstration
+DESCRIPTION:Lead: Dr Meghna Madhusudan\nPresenter: All fellows\nDemonstrat
+ ion with nursing and security staff.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A03@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261210T090000
+DTEND;TZID=Asia/Kolkata:20261210T100000
+SUMMARY:Prescribing safely in children and adolescents
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: All fellows\nOff-label use
+ \, consent and assent\, baseline tests and monitoring\, other biomedical 
+ investigations\, SOS orders. Autism clinic all day.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I04@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261211T150000
+DTEND;TZID=Asia/Kolkata:20261211T160000
+SUMMARY:Tutorial 1 · Writing the pink book and the case record
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: All fellows\nDiagnostic su
+ mmary versus diagnostic formulation (Kuruvilla and Kuruvilla)\; managemen
+ t plan as action statements.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:S04@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Baseline MCQ and EPA self-ratings
+DESCRIPTION:Lead: Faculty · time TBC\nPresenter: All fellows\nBaseline te
+ st and self-ratings by Friday 11 December\; time to be confirmed.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A01@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261214T090000
+DTEND;TZID=Asia/Kolkata:20261214T100000
+SUMMARY:Mental status examination in children and adolescents
+DESCRIPTION:Lead: Dr Meghna Madhusudan\nPresenter: Faculty-led\nMain sessi
+ on.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A07@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261216T090000
+DTEND;TZID=Asia/Kolkata:20261216T100000
+SUMMARY:Neurodevelopmental disorders: a map for the year
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: Faculty-led\nMidweek sessi
+ on.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I08@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Visit to Com DEALL\, Kalyan Nagar
+DESCRIPTION:Lead: Dr Keerthana Thatavarthi and the Com DEALL team\nPresent
+ er: All fellows\nHow early intervention runs\, what families are told\, a
+ nd how progress reports come back to us.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I03@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261218T150000
+DTEND;TZID=Asia/Kolkata:20261218T160000
+SUMMARY:Tutorial 2 · How we diagnose autism here: INDT-ASD and ISAA in pr
+ actice
+DESCRIPTION:Lead: Dr Vijaya Raman and the Department of Clinical Psycholog
+ y team\nPresenter: All fellows\nFirst alternate-Friday tutorial after ind
+ uction.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I07@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261221T090000
+DTEND;TZID=Asia/Kolkata:20261221T100000
+SUMMARY:Suicide and self-harm in young people: risk assessment and safety 
+ planning
+DESCRIPTION:Lead: Dr Priya\nPresenter: Faculty-led\nMain session.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I06@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20261228T090000
+DTEND;TZID=Asia/Kolkata:20261228T100000
+SUMMARY:Safeguarding: the child sexual abuse service\, disclosures and doc
+ umentation
+DESCRIPTION:Lead: Dr Keerthana Thatavarthi\nPresenter: Faculty-led\nMandat
+ ory reporting under POCSO\, POCSO proforma and documentation.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A04@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270104T090000
+DTEND;TZID=Asia/Kolkata:20270104T100000
+SUMMARY:Temperament and attachment
+DESCRIPTION:Lead: Dr Uttara Chari\nPresenter: Faculty-led\nMain session.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A02@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270108T150000
+DTEND;TZID=Asia/Kolkata:20270108T160000
+SUMMARY:Tutorial 3 · Talking with parents: difficult conversations and co
+ mmunicating a diagnosis
+DESCRIPTION:Lead: Dr Vijaya Raman\nPresenter: All fellows\nRole-play.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A06@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270111T090000
+DTEND;TZID=Asia/Kolkata:20270111T100000
+SUMMARY:Legal concerns in CAP: the MHCA 2017 and minors\, POCSO\, the Juve
+ nile Justice Act\, the RPwD Act 2016
+DESCRIPTION:Lead: Dr Keerthana Thatavarthi\nPresenter: Faculty-led\nMain s
+ ession.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A21@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270113T090000
+DTEND;TZID=Asia/Kolkata:20270113T100000
+SUMMARY:Children and adolescents with academic concerns
+DESCRIPTION:Lead: Dr Vijaya Raman\nPresenter: Faculty-led\nMidweek session
+ .
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A08@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No session: Sankranti\; tutorial moves to 22 Jan
+DESCRIPTION:Replacement tutorial is 22 January.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A09@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270118T090000
+DTEND;TZID=Asia/Kolkata:20270118T100000
+SUMMARY:Externalising disorders
+DESCRIPTION:Lead: Dr Keerthana Thatavarthi\nPresenter: Faculty-led\nMain s
+ ession
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:I09@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270120T150000
+DTEND;TZID=Asia/Kolkata:20270120T160000
+SUMMARY:Families as teachers
+DESCRIPTION:Lead: Dr Suhas Chandran (moderator)\nPresenter: Families\nA pa
+ rent\, a sibling\, a grandparent and a young adult from the TYA Programme
+  and OPD cohort on what they wish their child’s psychiatrist knew.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A10@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270122T150000
+DTEND;TZID=Asia/Kolkata:20270122T160000
+SUMMARY:Tutorial 4 (replacement) · Typical development and developmental 
+ surveillance
+DESCRIPTION:Lead: Dr Nelia Mathew\nPresenter: All fellows\nDebrief of the 
+ three half-day observations.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A11@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270125T090000
+DTEND;TZID=Asia/Kolkata:20270125T100000
+SUMMARY:Internalising disorders
+DESCRIPTION:Lead: Dr Meghna Madhusudan\nPresenter: Faculty-led\nMain sessi
+ on.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A12@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270129T150000
+DTEND;TZID=Asia/Kolkata:20270129T160000
+SUMMARY:Tutorial 5 · Reading a psychological assessment report: IQ\, deve
+ lopmental quotient\, adaptive behaviour and SLD testing\, and when a test
+  should wait
+DESCRIPTION:Lead: Department of Clinical Psychology\nPresenter: All fellow
+ s\nSkills tutorial.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A13@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270201T090000
+DTEND;TZID=Asia/Kolkata:20270201T100000
+SUMMARY:Case conference: biopsychosocial formulation of two new cases seen
+  in the first two months
+DESCRIPTION:Lead: Dr Vijaya Raman\nPresenter: Fellows 1 and 2\nMain sessio
+ n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A14@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Balint group 1: how reflective case discussion works here
+DESCRIPTION:Lead: Dr Uttara Chari\nPresenter: All fellows\nFriday in betwe
+ en tutorials\; monthly Balint group.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A15@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Session Notes to Science · research capacity building programme
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: All fellows\nOptional: att
+ end and help run one small group of therapists\, psychologists or educato
+ rs.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A16@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270212T150000
+DTEND;TZID=Asia/Kolkata:20270212T160000
+SUMMARY:Tutorial 6 · Certificates and disability paperwork: UDID\, IQ cer
+ tification\, guardianship under the National Trust Act\, income-tax 80DD\
+ , railway concession
+DESCRIPTION:Lead: Mr Ashish\nPresenter: All fellows\nSkills tutorial.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A17@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270215T090000
+DTEND;TZID=Asia/Kolkata:20270215T100000
+SUMMARY:Journal club\, randomised controlled trial: the MTA study (1999)
+DESCRIPTION:Lead: Dr Keerthana Thatavarthi\nPresenter: Fellow 3\nMTA Coope
+ rative Group. A 14-month randomized clinical trial of treatment strategie
+ s for attention-deficit/hyperactivity disorder. Arch Gen Psychiatry. 1999
+ \;56(12):1073–86.\nReading: A 14-month randomized clinical trial of tre
+ atment strategies for attention-deficit/hyperactivity disorder (the MTA s
+ tudy) https://doi.org/10.1001/archpsyc.56.12.1073
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A18@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270219T150000
+DTEND;TZID=Asia/Kolkata:20270219T160000
+SUMMARY:Tutorial 7 (extra) · Behavioural parent training: the first three
+  sessions
+DESCRIPTION:Lead: Mr Ashish\nPresenter: All fellows\nExtra tutorial.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A19@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270222T090000
+DTEND;TZID=Asia/Kolkata:20270222T100000
+SUMMARY:Seminar: ADHD across development\, assessment and evidence-based m
+ anagement
+DESCRIPTION:Lead: Dr Suhas Chandran\nPresenter: Fellow 4\nMain session
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:A20@cap-fellowship-stjohns
+DTSTAMP:20261211T073124Z
+DTSTART;TZID=Asia/Kolkata:20270226T140000
+DTEND;TZID=Asia/Kolkata:20270226T160000
+SUMMARY:Quarter 1 review: OSCE stations 2:00 to 4:00 pm\, and the baseline
+  MCQ repeated
+DESCRIPTION:Lead: All faculty\nPresenter: All fellows\nThree OSCE stations
+ : parent interview\, explaining an autism diagnosis\, suicide risk assess
+ ment ending in a safety plan. Individual reviews follow in week of 1 Marc
+ h.
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
